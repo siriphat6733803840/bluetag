@@ -1,0 +1,35 @@
+{
+  "name": "bluetag_mobile",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android",
+    "ios": "expo run:ios",
+    "web": "expo start --web",
+    "build": "expo export --platform web",
+    "build:web": "expo export --platform web",
+    "sync:expo": "npx expo install --fix",
+    "use:devbuild": "node scripts/switch-version.mjs devbuild",
+    "use:expo-go": "node scripts/switch-version.mjs expo-go"
+  },
+  "dependencies": {
+    "buffer": "^6.0.3",
+    "expo": "~55.0.4",
+    "expo-location": "~55.1.2",
+    "expo-status-bar": "~55.0.4",
+    "nativewind": "^4.2.2",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "0.83.2",
+    "react-native-ble-plx": "^3.5.1",
+    "react-native-maps": "1.26.20",
+    "react-native-web": "^0.21.0",
+    "tailwindcss": "^3.4.19"
+  },
+  "devDependencies": {
+    "@types/react": "~19.2.10",
+    "typescript": "~5.9.2"
+  },
+  "private": true
+}
